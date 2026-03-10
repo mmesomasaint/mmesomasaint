@@ -1,4 +1,4 @@
-# Hi, I'm [Friend's Name] 👋
+# Hi, I'm Mmesoma Saint👋
 ### Senior DevOps & Infrastructure Engineer 🚀
 
 I build resilient, automated, and scalable cloud infrastructures. My focus is on bridging the gap between development and operations through **Infrastructure as Code (IaC)** and **Cloud-Native orchestration**.
@@ -42,9 +42,9 @@ I build resilient, automated, and scalable cloud infrastructures. My focus is on
 ---
 
 ## 📫 Connect with Me
-- 💼 [LinkedIn]([Link])
-- 📧 [Email Address]
-- 🌐 [Portfolio/Blog Link]
+- 💼 [LinkedIn](https://linkedin/in/mmesomasaint)
+- 📧 [Email Address](mmesomasaint@gmail.com)
+- 🌐 [Portfolio](https://github.com/mmesomasaint)
 
 ---
 *"Automating the world, one pipeline at a time."*
