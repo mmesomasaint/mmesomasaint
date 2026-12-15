@@ -10,7 +10,7 @@ I design and build backend systems where data integrity, transactional safety, a
 
 | **Domain** | **Technologies** |
 | :---  | :---: | ---: |
-| **Languages** | Java, Python, Go (Golang), SQL
+| **Languages** | Java, Python, Go (Golang), SQL|
 | Data & Messaging | PostgreSQL, Redis, Apache Kafka |
 | Cloud & Containers | AWS, Kubernetes, Docker, CI/CD |
 | Observability & Testing | Prometheus, Grafana, k6, integration, concurrency, and invariant-based testing |
