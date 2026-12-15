@@ -15,17 +15,14 @@ I design and build backend systems where data integrity, transactional safety, a
 ## Tech Stack
 
 
+
 | **Domain** | **Technologies** |
+| :--- | :--- |
+| **Languages** | Java, Python, Go (Golang), SQL |
+| **Data & Messaging** | PostgreSQL, Redis, Apache Kafka |
+| **Cloud & Containers** | AWS, Kubernetes, Docker, CI/CD |
+| **Observability & Testing** | Prometheus, Grafana, k6, integration, concurrency, and invariant-based testing |
 
-| :---  | :---: | ---: |
-
-| **Languages** | Java, Python, Go (Golang), SQL|
-
-| Data & Messaging | PostgreSQL, Redis, Apache Kafka |
-
-| Cloud & Containers | AWS, Kubernetes, Docker, CI/CD |
-
-| Observability & Testing | Prometheus, Grafana, k6, integration, concurrency, and invariant-based testing |
 
 
 
@@ -77,6 +74,6 @@ Freelance backend system managing products, warehouses, stock movements, reserva
 ## Contact
 
 
-• [My LinkedIn Profile]([https://google.com](https://linkedin.com/in/mmesomasaint) "LinkedIn Profile")
+• [My LinkedIn Profile](https://linkedin.com/in/mmesomasaint "LinkedIn Profile")
 
 • [My Email](mailto:mmesomasaint@gmail.com "Email Address")
