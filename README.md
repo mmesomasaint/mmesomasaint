@@ -10,7 +10,7 @@ I design and build backend systems where data integrity, transactional safety, a
 
 **• Focus:** Backend architecture, transactional systems, cloud-native services, and platform reliability
 
-**• Education & Credentials:** $\color{red}{\text{Self-Taught}}$, ALX Software Engineering — Backend Specialization (Jan 2024)
+**• Education & Credentials:** $\color{red}{\text{Self-Taught}}$, ALX Software Engineering — Backend Specialization
 
 **• Location:** Nigeria (WAT / UTC+1) · Open to global remote roles (EMEA / Worldwide)
 
