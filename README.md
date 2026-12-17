@@ -86,6 +86,6 @@ Freelance backend system managing products, warehouses, stock movements, reserva
 ## Contact
 
 
-• [My LinkedIn Profile](https://linkedin.com/in/mmesomasaint "LinkedIn Profile")
+• [DM Me On LinkedIn!](https://linkedin.com/in/mmesomasaint "My LinkedIn Profile")
 
-• [My Email](mailto:mmesomasaint@gmail.com "Email Address")
+• [Email Me!](mailto:mmesomasaint@gmail.com "My Email Address")
